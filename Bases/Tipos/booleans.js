@@ -1,6 +1,7 @@
 "use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 (() => {
-    let isSUperman = true;
-    console.log(isSuperman);
+    let isSuperman = true;
+    let isBatman = false;
+    isSuperman = (isBatman) ? true : false;
+    console.log({ isSuperman });
 })();
