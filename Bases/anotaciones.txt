@@ -1,5 +1,0 @@
-Para el watch mode ejecutar:
-tsc --init //crea el archivo de configuracion 
-            inicial para transpilar
-tsc -watcth //o// tsc -w //crea el modo observador 
-            para poder transpilar al momento de guardar
