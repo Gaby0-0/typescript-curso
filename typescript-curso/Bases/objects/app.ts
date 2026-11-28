@@ -29,7 +29,9 @@ const bumblebee:Auto = {
 // Villanos debe de ser un arreglo de objetos personalizados
 
 type villano ={
-
+   nombre:string;
+  edad: number;
+  mutante:boolean;
 
 }
 const villanos = [{
@@ -48,18 +50,32 @@ const villanos = [{
 
 // Multiples tipos
 // cree dos tipos, uno para charles y otro para apocalipsis
-const charles = {
+type Charles = {
+  poder:string;
+  estatura: number;
+}
+
+const charles: Charles = {
   poder:"psiquico",
   estatura: 1.78
 };
 
-const apocalipsis = {
+type Apocalipsis={
+  lider:boolean;
+  miembros:string[]
+}
+
+
+
+const apocalipsis:Apocalipsis= {
   lider:true,
   miembros: ["Magneto","Tormenta","Psylocke","Angel"]
 }
 
 // Mystique, debe poder ser cualquiera de esos dos mutantes (charles o apocalipsis)
-let mystique;
+let mystique : (Charles | Apocalipsis);
 
 mystique = charles;
+console.log(mystique);
 mystique = apocalipsis;
+console.log(mystique);
