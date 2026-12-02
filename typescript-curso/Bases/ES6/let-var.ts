@@ -1,9 +1,10 @@
 (()=>{
+    
 
 
-    const nombre:string = 'Fernando'
+    const nombre = 'Fernando'
 
-    const getName=():void=>{
+    const getName=()=>{
         console.log('viejo getName');
     }
 

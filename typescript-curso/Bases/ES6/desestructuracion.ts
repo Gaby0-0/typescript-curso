@@ -34,6 +34,6 @@
    const avengersArr:[string, boolean, boolean] = ['Cap.América', true, true]
 
    const [capitan,ironman,num] = avengersArr;
-   console.log({ironman,capitan})
+   //console.log({ironman,capitan})
 
 })()
